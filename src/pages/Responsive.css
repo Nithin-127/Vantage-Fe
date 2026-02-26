@@ -1,0 +1,170 @@
+/* Responsive.css - Global responsive adjustments for Vantage */
+
+/* Base breakpoints */
+/* Mobile first (default) */
+
+/* Navbar adjustments */
+.navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 1.5rem;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+    width: 100%;
+    justify-content: flex-start;
+    margin: 0.5rem 0;
+}
+
+.nav-center {
+    margin-left: 0;
+}
+
+.search-bar {
+    max-width: 100%;
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    gap: 2rem;
+}
+
+.hero-left,
+.hero-right {
+    max-width: 100%;
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+}
+
+.hero-buttons {
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.btn-primary,
+.btn-secondary {
+    width: 100%;
+    text-align: center;
+}
+
+/* Categories Grid */
+.categories-grid {
+    gap: 1rem;
+}
+
+.category-card {
+    flex: 1 1 calc(50% - 1rem);
+    min-width: 140px;
+}
+
+/* Products Section */
+.products-section {
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+}
+
+.filters-sidebar {
+    width: 100%;
+    order: 2;
+    margin-top: 1rem;
+}
+
+.products-main {
+    width: 100%;
+}
+
+.product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.product-card {
+    max-width: 100%;
+}
+
+/* Tablet breakpoint */
+@media (min-width: 640px) {
+    .navbar {
+        flex-direction: row;
+        align-items: center;
+        padding: 1.25rem 2rem;
+    }
+
+    .nav-left,
+    .nav-center,
+    .nav-right {
+        width: auto;
+        margin: 0;
+    }
+
+    .nav-center {
+        margin-left: 2rem;
+    }
+
+    .search-bar {
+        max-width: 300px;
+    }
+
+    .hero {
+        flex-direction: row;
+        padding: 3rem 2rem;
+        gap: 3rem;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: auto;
+    }
+
+    .category-card {
+        flex: 1 1 calc(33.33% - 1rem);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop breakpoint */
+@media (min-width: 1024px) {
+    .navbar {
+        padding: 1.25rem 4rem;
+    }
+
+    .search-bar {
+        max-width: 480px;
+    }
+
+    .hero {
+        padding: 4rem 4rem;
+        gap: 4rem;
+    }
+
+    .hero-title {
+        font-size: 3.5rem;
+    }
+
+    .category-card {
+        flex: 1 1 calc(20% - 1rem);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
